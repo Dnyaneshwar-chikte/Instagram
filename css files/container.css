@@ -1,0 +1,13 @@
+
+.card-container{
+    height: 600px;
+    width: 400px;
+    background-color: #fff;
+    border-radius: 30px;
+    padding: 20px;
+    transition: box-shadow 0.9s;
+}
+
+.card-container:hover{
+    box-shadow: 20px 20px 1px rgba(12, 11, 11, 0.2);
+}

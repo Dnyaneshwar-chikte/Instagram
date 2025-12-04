@@ -1,0 +1,11 @@
+.middle-section{
+    background-color: black;
+    margin-top: 10px;
+    height: 400px ;
+}
+
+.middle-section img{
+    height: 100%;
+    width: 100%;
+    object-fit:cover;
+}

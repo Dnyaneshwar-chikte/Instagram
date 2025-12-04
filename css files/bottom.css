@@ -1,0 +1,33 @@
+.bottom-section{
+    margin-top: 10px;
+}
+
+.icon-3 img{
+    height: 30px;
+    width: 30px;
+    margin-right: 7px;
+     flex: 100;
+}
+.icons{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+   
+}
+
+#horiz-dots{
+    height: 30px;
+    width: 30px;
+    margin-left: 40px;
+
+}
+
+.bookmark-icon
+{
+    height: 30px;
+    width: 30px;
+}
+
+.info p{
+    font-size: small;
+}

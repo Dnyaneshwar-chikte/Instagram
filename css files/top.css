@@ -1,0 +1,29 @@
+.top-section{
+    display: flex;
+    align-items: center;
+    flex: 100;
+}
+
+.username{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+}
+.firstname{
+    font-weight: bold;
+
+}
+.location{
+    color: grey;
+    font-size: small;
+}
+
+.top-section img{
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    object-position:top;
+    border-radius: 100%;
+    margin-right: 10px;
+}
